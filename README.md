@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi 👋, I'm Saumya
 
-<!--
-**soumya929/soumya929** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **B.Sc. (Hons) Computer Science** student at **Kalindi College**  
+🤖 **Aspiring AI/ML Developer** | Passionate about intelligent systems & problem-solving  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+- 📚 Currently pursuing B.Sc. (Hons) Computer Science  
+- 🧠 Strong interest in **Artificial Intelligence & Machine Learning**  
+- 💡 Curious about data, algorithms, and real-world AI applications  
+- 🚀 Actively learning and building projects to strengthen my skills  
+
+---
+
+## 🛠️ Skills & Technologies
+- **Programming:** Python, C++, Java (basic)  
+- **AI/ML:** NumPy, Pandas, Matplotlib, Scikit-learn (learning)  
+- **Core CS:** Data Structures, Algorithms, OOPs  
+- **Tools:** Git, GitHub, Jupyter Notebook  
+
+---
+
+## 🌱 Currently Learning
+- Machine Learning fundamentals  
+- Data Analysis & Visualization  
+- Deep Learning basics  
+
+---
+
+## 📌 Goals
+- Build impactful AI/ML projects  
+- Contribute to open-source  
+- Grow as a confident and skilled AI developer  
+
+---
+
+## 📫 Connect With Me
+- 📧 Email: **soumyaratwal04@gmail.com**  
+- 💼 GitHub: *You’re already here!* 😄  
+
+---
+
+⭐ *Feel free to explore my repositories and connect with me!*
